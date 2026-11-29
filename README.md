@@ -4,7 +4,7 @@ Global Chem is a public dictionary of common chemical lists using the Common Che
 
 For more documentation, please navigate to our Github Wiki.
 
-- Demo https://colab.research.google.com/drive/1HaDvAYpaX0_2Eqx1NSl5uJTRkE_0na-L?usp=sharing
+- Demo https://colab.research.google.com/drive/1HaDvAYpaX0_2Eqx1NSl5uJTRkE_0na-L?usp=sharing.
 - Join Our Community: https://discord.gg/xygRVwNZP8
 
 ![Global Chem Downloads](https://pepy.tech/badge/global-chem)
